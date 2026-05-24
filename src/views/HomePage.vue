@@ -141,17 +141,7 @@ onMounted(() => {
 
 <style scoped>
 .loading-center { display: flex; justify-content: center; align-items: center; height: 60vh; }
-
 .judul-aplikasi { font-weight: 700; color: var(--ion-text-color); letter-spacing: 0.5px; }
-
-/* CSS Segment */
-.segmen-tab {
-  margin: 15px;
-  border-radius: 8px;
-  --background: var(--ion-color-light); /* Background segment */
-}
-
-/* 2. Atur TOMBOLNYA secara spesifik (INI KUNCI SOLUSINYA) */
 .segmen-tab { margin: 15px 15px 5px 15px; background-color: var(--ion-color-light); color: var(--ion-text-color); border-radius: 8px; }
 .segmen-tab ion-label { color: var(--ion-text-color); font-weight: 600; font-size : 1rem; } 
 

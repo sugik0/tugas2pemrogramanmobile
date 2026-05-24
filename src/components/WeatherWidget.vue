@@ -1,4 +1,3 @@
-<!-- components/WeatherWidget.vue -->
 <template>
   <div class="widget-wrapper">
     <ion-card class="weather-widget" :class="theme">
@@ -31,11 +30,9 @@ defineProps(['weather', 'theme', 'salam', 'formatTime']);
 </script>
 
 <style scoped>
-/* Pindahkan semua CSS terkait widget dari file utama ke sini */
+/* CSS di Widget */
 .widget-wrapper { background-color: var(--ion-color-light); padding: 5px 0; }
 .weather-widget { margin: 0 15px; border-radius: 20px; color: white; box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); transition: background 0.5s ease; }
-
-/* CSS di Widget */
 .widget-header { display: flex; justify-content: space-between; font-size: 1rem; font-weight: 600; padding-bottom: 10px; border-bottom: 1px solid rgba(255, 255, 255, 0.3); margin-bottom: 15px; }
 .widget-body { display: flex; flex-direction: column; align-items: center; }
 .widget-temp-group { display: flex; align-items: center; gap: 10px; }
